@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub, Notion & eXeLearning Sync / PDF",
+  "version": "1.4",
+  "description": "Unifica secciones seleccionadas de GitHub, Notion y eXeLearning para imprimir en PDF por secciones y exportar entre plataformas (.md y .html).",
+  "icons": {
+    "16": "icon.png",
+    "32": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "sidePanel",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {
+    "default_title": "Abrir Sync & PDF Exporter",
+    "default_icon": {
+      "16": "icon.png",
+      "32": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
